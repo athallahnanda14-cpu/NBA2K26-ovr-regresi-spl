@@ -1,0 +1,90 @@
+
+=== Point Guard (PG) (n = 53, OVR 68-98) ===
+Ukuran SPL awal       : 53 persamaan, 13 variabel
+Ukuran persamaan normal: 13 x 13
+Bilangan kondisi A^T A : 3.573e+07
+Selisih maks dgn NumPy : 4.01e-12
+MAE (data latih)       : 1.763
+R^2                    : 0.9193
+E_RMS (data latih)     : 2.210
+MAE leave-one-out      : 2.322 (galat maks 6.91)
+E_RMS leave-one-out    : 2.922
+Konstanta b0           : -46.080
+  Three-Point Shot   +0.3291
+  Ball Handle        +0.2850
+  Pass Accuracy      +0.2433
+  Close Shot         +0.1460
+  Perimeter Defense  +0.1329
+  Driving Layup      +0.1151
+  Defensive Rebound  +0.1141
+  Speed              +0.1004
+  Block              +0.0716
+  Mid-Range Shot     +0.0636
+  Strength           +0.0342
+  Interior Defense   +0.0263
+Galat leave-one-out terbesar:
+  J. Alvarado            New York Knicks          OVR 78  tebakan 71.09  galat -6.91
+  J. McLaughlin          San Antonio Spurs        OVR 73  tebakan 79.29  galat +6.29
+  D. Russell             Washington Wizards       OVR 76  tebakan 82.25  galat +6.25
+  B. Wesley              Portland Trail Blazers   OVR 74  tebakan 67.95  galat -6.05
+  S. Cooper              Washington Wizards       OVR 74  tebakan 79.22  galat +5.22
+
+=== Center (C) (n = 61, OVR 68-98) ===
+Ukuran SPL awal       : 61 persamaan, 13 variabel
+Ukuran persamaan normal: 13 x 13
+Bilangan kondisi A^T A : 9.828e+06
+Selisih maks dgn NumPy : 3.02e-13
+MAE (data latih)       : 2.368
+R^2                    : 0.7421
+E_RMS (data latih)     : 3.103
+MAE leave-one-out      : 3.029 (galat maks 9.85)
+E_RMS leave-one-out    : 3.986
+Konstanta b0           : 16.542
+  Interior Defense   +0.1754
+  Driving Layup      +0.1613
+  Defensive Rebound  +0.1480
+  Mid-Range Shot     +0.0893
+  Ball Handle        +0.0806
+  Pass Accuracy      +0.0719
+  Block              +0.0676
+  Close Shot         +0.0531
+  Strength           +0.0464
+  Three-Point Shot   +0.0319
+  Speed              -0.0244
+  Perimeter Defense  -0.0448
+Galat leave-one-out terbesar:
+  R. Gobert              Minnesota Timberwolves   OVR 85  tebakan 75.15  galat -9.85
+  K. Towns               New York Knicks          OVR 91  tebakan 81.83  galat -9.17
+  V. Wembanyama          San Antonio Spurs        OVR 98  tebakan 89.21  galat -8.79
+  L. Garza               Boston Celtics           OVR 79  tebakan 70.24  galat -8.76
+  R. Williams III        Portland Trail Blazers   OVR 80  tebakan 87.95  galat +7.95
+
+=== Gabungan PG + C (n = 114, OVR 68-98) ===
+Ukuran SPL awal       : 114 persamaan, 13 variabel
+Ukuran persamaan normal: 13 x 13
+Bilangan kondisi A^T A : 1.006e+07
+Selisih maks dgn NumPy : 8.31e-13
+MAE (data latih)       : 2.774
+R^2                    : 0.7610
+E_RMS (data latih)     : 3.431
+MAE leave-one-out      : 3.142 (galat maks 10.66)
+E_RMS leave-one-out    : 3.895
+Konstanta b0           : 8.520
+  Driving Layup      +0.2235
+  Pass Accuracy      +0.1463
+  Mid-Range Shot     +0.1381
+  Close Shot         +0.1333
+  Defensive Rebound  +0.1128
+  Block              +0.1117
+  Ball Handle        +0.0848
+  Interior Defense   +0.0687
+  Perimeter Defense  +0.0111
+  Speed              -0.0027
+  Strength           -0.0165
+  Three-Point Shot   -0.0189
+Galat leave-one-out terbesar:
+  R. Gobert              Minnesota Timberwolves   OVR 85  tebakan 74.34  galat -10.66
+  S. Curry               Golden State Warriors    OVR 96  tebakan 87.84  galat -8.16
+  D. Lillard             Portland Trail Blazers   OVR 89  tebakan 81.00  galat -8.00
+  D. Russell             Washington Wizards       OVR 76  tebakan 83.89  galat +7.89
+  K. Towns               New York Knicks          OVR 91  tebakan 83.18  galat -7.82

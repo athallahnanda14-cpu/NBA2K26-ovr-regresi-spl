@@ -1,0 +1,115 @@
+Nama,Tim,Posisi,OVR,Driving Layup,Close Shot,Mid-Range Shot,Three-Point Shot,Ball Handle,Pass Accuracy,Interior Defense,Perimeter Defense,Block,Defensive Rebound,Speed,Strength
+S. Curry,Golden State Warriors,PG,96,94,98,94,99,97,89,30,69,51,53,84,48
+B. Podziemski,Golden State Warriors,PG,81,87,94,79,81,84,69,45,63,40,68,82,54
+P. Spencer,Golden State Warriors,PG,76,70,86,76,80,79,79,44,55,35,50,75,54
+L.J. Cryer,Golden State Warriors,PG,74,70,86,79,83,79,77,25,57,25,48,84,32
+K. Porzingis,Golden State Warriors,C,83,79,93,90,80,68,50,75,56,84,68,66,74
+A. Horford,Golden State Warriors,C,80,65,92,79,80,50,79,82,68,84,77,53,91
+Q. Post,Golden State Warriors,C,76,69,95,89,76,43,59,62,33,67,74,47,70
+C. Bassey,Golden State Warriors,C,73,70,92,69,62,42,35,77,57,93,89,67,66
+S. Gilgeous-Alexander,Oklahoma City Thunder,PG,98,97,97,99,82,95,97,69,86,62,54,86,62
+A. Mitchell,Oklahoma City Thunder,PG,84,94,95,79,80,82,74,43,77,52,52,83,53
+J. McCain,Oklahoma City Thunder,PG,80,82,84,79,86,86,73,45,63,35,52,76,52
+N. Topic,Oklahoma City Thunder,PG,73,81,81,69,75,86,81,45,63,47,47,79,59
+I. Hartenstein,Oklahoma City Thunder,C,84,79,96,79,55,56,50,83,41,71,88,62,84
+J. Williams,Oklahoma City Thunder,C,79,77,83,85,82,59,70,68,54,72,87,50,60
+B. Carlson,Oklahoma City Thunder,C,73,47,82,72,78,37,47,52,30,82,72,35,60
+T. Sorber,Oklahoma City Thunder,C,72,70,75,70,60,66,69,69,58,75,69,59,72
+L. Doncic,Los Angeles Lakers,PG,98,96,98,94,89,95,95,58,59,53,82,84,72
+N. Smith Jr.,Los Angeles Lakers,PG,73,82,96,70,83,79,70,33,63,42,41,84,48
+B. James Jr.,Los Angeles Lakers,PG,71,70,64,72,79,70,67,47,72,44,50,87,60
+D. Ayton,Los Angeles Lakers,C,79,75,98,85,63,61,53,76,49,72,83,75,85
+J. Hayes,Los Angeles Lakers,C,79,79,98,68,60,38,29,78,48,80,67,58,72
+M. Kleber,Los Angeles Lakers,C,74,73,86,70,67,64,70,80,77,63,54,45,79
+D. Timme,Los Angeles Lakers,C,72,68,86,75,75,52,58,57,40,45,60,48,68
+D. White,Boston Celtics,PG,86,85,82,85,75,86,88,58,91,80,51,88,46
+P. Pritchard,Boston Celtics,PG,83,85,98,88,85,82,84,36,60,35,51,75,41
+D. Banton,Boston Celtics,PG,73,84,56,71,77,76,78,40,68,67,51,76,66
+M. Shulga,Boston Celtics,PG,68,74,74,77,80,75,75,42,60,28,47,75,52
+N. Queta,Boston Celtics,C,81,75,98,76,50,38,52,76,45,86,83,59,79
+N. Vucevic,Boston Celtics,C,79,70,97,83,79,35,77,68,41,60,85,62,87
+L. Garza,Boston Celtics,C,79,74,98,74,87,35,55,54,30,65,53,40,69
+A. Williams,Boston Celtics,C,69,67,67,60,55,64,66,70,60,68,60,66,69
+J. Brunson,New York Knicks,PG,96,98,96,97,89,95,96,55,73,32,48,84,60
+J. Alvarado,New York Knicks,PG,78,70,91,74,78,73,70,31,85,37,53,76,42
+T. Kolek,New York Knicks,PG,74,82,82,79,82,77,79,32,73,40,58,74,54
+K. Towns,New York Knicks,C,91,82,93,69,83,65,75,71,50,57,93,76,87
+M. Robinson,New York Knicks,C,80,66,90,68,32,40,70,83,49,88,87,48,84
+A. Hukporti,New York Knicks,C,73,59,41,57,47,45,43,74,37,90,75,47,68
+T. Jemison III,New York Knicks,C,72,60,83,50,29,40,44,71,37,76,65,55,76
+J. Murray,Denver Nuggets,PG,89,90,89,90,88,89,84,35,77,50,55,80,54
+T. Jones,Denver Nuggets,PG,73,89,88,78,70,86,84,30,67,35,41,71,34
+J. Pickett,Denver Nuggets,PG,73,75,91,70,85,75,72,47,62,37,60,72,59
+K.J. Simpson,Denver Nuggets,PG,73,78,76,53,74,87,78,42,64,25,57,76,52
+N. Jokic,Denver Nuggets,C,98,91,99,98,84,76,93,83,61,61,97,63,96
+J. Valanciunas,Denver Nuggets,C,79,80,98,74,72,35,36,69,40,81,88,49,91
+Z. Nnaji,Denver Nuggets,C,74,77,73,76,72,37,33,72,54,73,67,77,70
+D. Holmes II,Denver Nuggets,C,73,68,77,76,78,60,49,76,63,62,55,75,60
+D. Fox,San Antonio Spurs,PG,87,95,98,91,77,86,85,34,84,42,52,97,46
+D. Harper,San Antonio Spurs,PG,85,92,93,93,81,90,75,52,70,52,55,88,52
+J. McLaughlin,San Antonio Spurs,PG,73,84,69,74,86,84,83,25,73,25,46,72,52
+V. Wembanyama,San Antonio Spurs,C,98,86,92,78,83,73,72,96,80,99,98,66,69
+L. Kornet,San Antonio Spurs,C,78,69,85,66,70,43,50,74,32,81,68,38,66
+M. Plumlee,San Antonio Spurs,C,76,81,85,60,58,37,75,74,46,75,89,57,80
+K. Olynyk,San Antonio Spurs,C,76,75,93,70,74,42,70,70,50,60,71,31,70
+B. Biyombo,San Antonio Spurs,C,71,60,92,62,25,35,25,82,50,82,81,48,80
+D. DiVincenzo,Minnesota Timberwolves,PG,80,86,84,88,84,79,77,58,82,51,54,87,60
+M. Conley,Minnesota Timberwolves,PG,78,72,86,70,74,82,82,31,83,51,45,83,40
+N. Hyland,Minnesota Timberwolves,PG,76,80,75,88,82,79,74,30,66,51,47,87,32
+Z. Pullin,Minnesota Timberwolves,PG,68,70,72,74,75,76,73,49,63,32,44,79,48
+R. Gobert,Minnesota Timberwolves,C,85,57,80,54,25,35,68,90,64,82,87,48,87
+N. Reid,Minnesota Timberwolves,C,82,82,97,63,81,58,59,78,54,73,78,50,87
+J. Beringer,Minnesota Timberwolves,C,72,70,69,45,26,47,49,73,40,80,70,56,65
+R. Zikarsky,Minnesota Timberwolves,C,68,57,70,50,39,37,50,68,52,74,70,48,65
+R. Sheppard,Houston Rockets,PG,81,78,88,83,83,79,79,54,78,62,51,90,56
+F. VanVleet,Houston Rockets,PG,80,70,75,82,78,86,84,27,80,51,49,83,42
+J. Davison,Houston Rockets,PG,70,72,70,73,71,86,72,25,56,61,55,85,54
+A. Sengun,Houston Rockets,C,88,80,94,72,74,62,79,72,63,70,74,52,86
+S. Adams,Houston Rockets,C,78,69,73,65,26,35,69,80,55,65,75,48,96
+C. Capela,Houston Rockets,C,78,70,75,50,25,48,34,83,47,89,80,58,82
+K. Irving,Dallas Mavericks,PG,91,97,91,98,86,99,80,32,67,51,51,85,37
+B. Williams,Dallas Mavericks,PG,80,88,85,95,69,82,80,33,62,51,53,79,62
+R. Nembhard,Dallas Mavericks,PG,76,79,82,79,80,86,89,31,66,30,50,80,37
+D. Gafford,Dallas Mavericks,C,80,75,91,65,29,35,37,84,57,83,79,75,73
+D. Lively,Dallas Mavericks,C,80,82,97,60,52,52,69,83,57,90,80,50,70
+M. Bagley III,Dallas Mavericks,C,80,78,94,79,80,62,47,58,49,70,75,73,80
+D. Powell,Dallas Mavericks,C,74,70,96,69,78,60,55,74,45,60,69,71,80
+M. Cisse,Dallas Mavericks,C,73,67,81,44,25,40,40,75,44,96,83,59,68
+T. Smith,Dallas Mavericks,C,70,64,72,75,73,57,39,53,52,59,73,72,58
+L. Ball,Charlotte Hornets,PG,88,84,83,76,84,88,93,45,70,42,65,84,50
+C. White,Charlotte Hornets,PG,81,85,90,74,80,87,79,49,64,35,59,85,56
+T. Mann,Charlotte Hornets,PG,74,87,66,70,76,83,77,49,62,40,56,74,53
+M. Diabate,Charlotte Hornets,C,80,79,85,72,67,40,42,65,41,73,79,73,60
+R. Kalkobrenner,Charlotte Hornets,C,80,60,98,74,73,37,50,78,30,89,65,44,67
+X. Tillman Sr.,Charlotte Hornets,C,73,73,86,68,62,61,62,74,66,57,72,46,72
+P.J. Hall,Charlotte Hornets,C,72,68,60,73,74,60,48,55,47,60,77,73,70
+T. Young,Washington Wizards,PG,89,94,94,97,83,96,92,31,55,32,43,84,50
+C. Carrington,Washington Wizards,PG,78,75,69,91,83,86,79,40,55,42,54,82,54
+D. Russell,Washington Wizards,PG,76,85,94,92,76,90,82,40,57,37,53,81,54
+S. Cooper,Washington Wizards,PG,74,79,77,94,79,86,75,25,70,40,54,88,39
+A. Sarr,Washington Wizards,C,84,82,84,71,76,73,65,78,72,96,77,73,67
+T. Vukcevic,Washington Wizards,C,77,79,98,74,78,51,45,59,44,81,72,57,72
+J. Reese,Washington Wizards,C,77,78,73,66,30,62,47,67,59,51,87,68,76
+K. George,Utah Jazz,PG,87,90,94,83,81,86,85,34,65,45,52,79,55
+I. Collier,Utah Jazz,PG,82,87,94,68,73,86,90,30,62,52,48,95,60
+E. Harkless,Utah Jazz,PG,72,74,74,74,75,76,74,42,76,47,57,80,57
+W. Kessler,Utah Jazz,C,83,65,97,74,70,44,42,84,65,93,88,37,74
+J. Nurkic,Utah Jazz,C,82,68,97,88,79,40,70,71,45,56,93,51,90
+K. Filipowski,Utah Jazz,C,79,64,97,70,76,69,60,60,55,61,86,77,68
+K. Love,Utah Jazz,C,76,72,98,79,80,52,65,69,50,57,89,60,80
+O. Tshiebwe,Utah Jazz,C,74,78,97,69,37,40,42,69,48,45,80,75,69
+C. Cunningham,Detroit Pistons,PG,96,94,94,97,86,86,92,63,83,65,63,83,62
+D. Jenkins,Detroit Pistons,PG,80,84,76,84,83,86,80,32,69,50,46,75,45
+M. Sasser,Detroit Pistons,PG,76,78,76,60,87,80,74,35,70,42,43,75,47
+J. Duren,Detroit Pistons,C,85,82,96,70,35,59,59,88,62,70,94,73,95
+P. Reed,Detroit Pistons,C,79,79,98,74,76,52,48,69,43,90,76,49,84
+I. Stewart,Detroit Pistons,C,79,76,92,77,77,34,44,84,67,91,66,63,89
+T. Smith,Detroit Pistons,C,68,63,70,49,37,34,45,60,34,62,70,52,80
+D. Lillard,Portland Trail Blazers,PG,89,85,82,95,86,89,84,31,69,37,54,87,63
+J. Holiday,Portland Trail Blazers,PG,83,85,91,81,84,79,80,66,90,32,55,79,49
+S. Henderson,Portland Trail Blazers,PG,81,83,74,97,79,86,79,41,66,50,49,90,53
+C. Love,Portland Trail Blazers,PG,76,79,75,91,76,79,74,34,65,35,51,83,51
+B. Wesley,Portland Trail Blazers,PG,74,79,71,42,70,83,78,49,73,40,48,78,40
+D. Clingan,Portland Trail Blazers,C,84,69,94,78,75,46,55,82,49,86,90,44,78
+R. Williams III,Portland Trail Blazers,C,80,82,98,69,74,48,57,83,40,95,91,71,83
+Y. Hansen,Portland Trail Blazers,C,70,60,62,66,63,32,67,69,40,66,67,47,65
