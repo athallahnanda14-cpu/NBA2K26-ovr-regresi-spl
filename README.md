@@ -80,5 +80,4 @@ Koordinat potongan gambar di `src/ocr_lib.py` disesuaikan dengan tangkapan layar
 
 ## Tautan
 
-- Makalah: [tautan makalah di website dosen]
-- Video penjelasan: [tautan YouTube]
+- Video penjelasan: https://youtu.be/ryMUeWpygFo
